@@ -1,11 +1,6 @@
-:root {
-    --primary-color: linear-gradient(45deg, orange, purple, green)
-    --secundary-color: blue;
-
-}
 header{
     height: 170px;
-    background-color: #33348E;
+    background-image: linear-gradient(to right, #CC2229, #33348E);
     display:flex ;
     align-items: center;
     justify-content: space-between;
@@ -28,13 +23,23 @@ header{
 
 }
 .jersey{
-    margin-left:100px ;
+    margin-left:200px ;
     position: absolute;
     z-index: -1;
 }
 .jersey img{
-    width: 90vw;
-    height: 50vh;
+    width: 85vw;
+    height: 45vh;
+}
+.logo{
+    position: absolute;
+    margin-left:850px ;
+    top:400px;
+    margin-left:450px ;
+}
+.logo img{
+    width: 53vw;
+    height:39vh;
 }
 
 
