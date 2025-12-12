@@ -1,45 +1,60 @@
 header{
-    height: 170px;
+    height: 100px;
+    
     background-image: linear-gradient(to right, #CC2229, #33348E);
     display:flex ;
-    align-items: center;
-    justify-content: space-between;
+
 }
 .nav-bar img{
     height:66px ;
     width: 66px;
-    margin: 30px;
+    margin: 20px;
 
 }
-.direcao img{
-    margin:1200px;
+.direcao {
+    display: flex;
+    margin-left: 550px;
+    margin-top: 1px;
+    
 }
 .quadradao{
     height: 950px;
-    width: 1450px;
+    width: 1000px;
     background-color: white;
-    margin-top:220px;
-    margin-left: 530px; 
+    display: flex;
+    margin-top:150px;
+    margin-left: 175px; 
+
 
 }
 .jersey{
-    margin-left:200px ;
     position: absolute;
+    left: 100px;
     z-index: -1;
 }
 .jersey img{
     width: 85vw;
-    height: 45vh;
+    height: 55vh;
 }
 .logo{
     position: absolute;
     margin-left:850px ;
-    top:400px;
-    margin-left:450px ;
+    top:320px;
+    margin-left:380px ;
 }
 .logo img{
-    width: 53vw;
-    height:39vh;
+    width: 45vw;
+    height:30vh;
+}
+.tenis {
+    display: flex;
+    margin-left:-30px;
+    margin-top: -10px;
+}
+
+.tenis img{
+    width: 50vw;
+    height: 30vh;
 }
 
 
